@@ -17,3 +17,4 @@ function printNumber(num) {
   if (num <= 0) return console.log("Please enter a positive number.");
   console.log("Number:", num);
 }
+.
